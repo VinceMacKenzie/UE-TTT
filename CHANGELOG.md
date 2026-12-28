@@ -20,7 +20,7 @@ Mi változott a TTT egyes változataiban. A kiadott változatok a [Releases](htt
 ### Képernyők
 - Eredménytábla a Tab gombon
 - Összesítő a kör végén: ki volt kicsoda, mi történt, és mennyi pénzt kaptál
-- Játék közben az Esc is megnyitja a menüt (még készül)
+- Játék közben az Esc is megnyitja a menüt
 
 ### Látvány
 - Átalakított város: részletesebb anyagok, kopás és por, tócsák, poros levegő, lámpafény, fű a járda szélén
