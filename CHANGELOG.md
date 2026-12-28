@@ -2,9 +2,7 @@
 
 Mi változott a TTT egyes változataiban. A kiadott változatok a [Releases](https://github.com/VinceMacKenzie/UE-TTT/releases) oldalon tölthetők le.
 
-## 0.4 – készülőben
-
-> Ez a változat még nem tölthető le. A tartalma a kiadásig változhat.
+## [0.4](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.4) – 2026-12-28
 
 ### Játékmenet
 - Körök titkos szerepekkel: Bandita, Civil és Seriff
