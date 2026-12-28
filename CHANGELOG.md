@@ -2,6 +2,37 @@
 
 Mi változott a TTT egyes változataiban. A kiadott változatok a [Releases](https://github.com/VinceMacKenzie/UE-TTT/releases) oldalon tölthetők le.
 
+## [0.5](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.5) – 2026-12-28
+
+### Hangok
+- Lépések, lövések, ruhák, állatok, szél és a város hangjai
+- A hangerő a beállításokban állítható, alapból 50%
+
+### Fegyverek
+- Winchester ismétlőpuska, töltőkeret a forgózáras puskához
+- Lőporfüst minden lövésnél
+- Újrahangolt sebzések mind a tíz fegyvernél
+
+### Játékmenet
+- A karma a fiókodban marad, a lobbikhoz minimum karma állítható
+- A kör és a felkészülés hossza lobbinként állítható
+- Kész gomb a kör végén: ha mindenki kész, hamarabb kezdődik a következő kör
+- /startround parancs a hosztnak, a moderátoroknak és az adminoknak
+- A bolt pénze lobbinként nulláról indul, a körökért járó pénz a fiókodba is bekerül
+- Olcsóbb tárgyak a boltban
+
+### Kinézet
+- 32 új, különleges karakter a /skin menüben. Egyelőre csak nézni lehet őket, megvenni később
+
+### Képernyők
+- Célkereszt-készítő, a kész célkereszt kóddal megosztható
+- A chatben a Tab kiegészíti a játékosok nevét
+- Az Official szobák elrejthetők a lobbik listájában
+
+### Látvány
+- Tócsák a főkereszteződés mind a négy ágán
+- Szebb lámpafény, szálló por
+
 ## [0.4](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.4) – 2026-12-28
 
 ### Játékmenet
