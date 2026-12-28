@@ -1,0 +1,76 @@
+# Változások
+
+Mi változott a TTT egyes változataiban. A kiadott változatok a [Releases](https://github.com/VinceMacKenzie/UE-TTT/releases) oldalon tölthetők le.
+
+## 0.4 – készülőben
+
+> Ez a változat még nem tölthető le. A tartalma a kiadásig változhat.
+
+### Játékmenet
+- Körök titkos szerepekkel: Bandita, Civil és Seriff
+- A halál addig titok, amíg valaki meg nem vizsgálja a holttestet
+- A kiesett játékosok a kör végéig a többieket nézhetik
+- Karma és körnapló
+
+### Bolt
+- A Bandita és a Seriff a kör közben a B gombbal vásárolhat
+- Banditáknak például dinamit, kés és füstbomba, Seriffeknek nagyító, lasszó és gyógyító whisky
+- A körökért járó pénz a fiókodba kerül, vendégként csak a játék végéig marad meg
+
+### Képernyők
+- Eredménytábla a Tab gombon
+- Összesítő a kör végén: ki volt kicsoda, mi történt, és mennyi pénzt kaptál
+- Játék közben az Esc is megnyitja a menüt (még készül)
+
+### Látvány
+- Átalakított város: részletesebb anyagok, kopás és por, tócsák, poros levegő, lámpafény, fű a járda szélén
+- Az új effektek a Grafikai beállítások második oldalán külön állíthatók
+- Körönként váltó napszak, mindenkinél ugyanaz
+
+### Egyéb
+- A /bolt parancs új neve /fegyver, és csak adminok használhatják
+
+## [0.3](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.3) – 2026-12-26
+- Új Grafikai beállítások oldal a menüben
+- Alacsony, Közepes, Magas és Ultra szint, gyengébb gépre is
+- Élsimítás, felbontás, FPS-korlát, látómező, FPS-kijelző
+- Első indításkor a játék felméri a gépet, és szintet választ
+- Javítva: ranggal a weboldalról sem kell jelszó a lobbyhoz
+
+## [0.2.2](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.2.2) – 2026-12-26
+- Három állandó szoba: Official #1, #2 és #3
+- 8 férőhely, jelszó nélkül, bármikor beléphetsz
+- Az első belépőnél indul a játék, a többiek hozzá lépnek be
+- Ha ő kilép, egy másik játékos veszi át a szobát
+- Javítva: összeomlás, ha valaki csatlakozás közben lépett ki
+
+## [0.2.1](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.2.1) – 2026-12-26
+- Belépés a lobbyba a weboldalról, egyetlen kattintással
+- Ha már fut a játék, a futó játék lép be a lobbyba
+- Jelszavas lobbynál csak a jelszót kell beírni
+
+## [0.2](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.2) – 2026-12-26
+- 24 új karakter: a /skin menüben már 35 közül választhatsz
+- Választható haj, szakáll, hajszín, ruhaszín, levehető kalap
+- Gyorsabb letöltés: az indító már a GitHubról tölt
+- Fiókok: regisztrálhatsz, de vendégként is játszhatsz
+- A kinézeted a fiókoddal együtt megmarad
+- Ölésszámláló
+- Rangok és parancsok az adminoknak
+
+## [0.1.1](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.1.1) – 2026-12-26
+- Lovaglás: 18 ló vár a városban, mindig máshol
+- Oldd el a lovat, ülj fel, ügess vagy vágtázz
+- Nyeregből is lehet célozni és lőni
+- Rejtekhelyek: 60 szénakazal és bála, 26 hordó
+- A hordókat szét lehet lőni, és kiderül, ki van bennük
+- Lobby létrehozása után a házigazda rögtön játékban van
+- Érthetőbb üzenet a lobbyknál
+- Új ikonok
+- Új indító: hírek és képbeállítások egy ablakban
+- Az indító megjegyzi, hová telepítetted a játékot
+
+## [0.1](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.1) – 2026-12-25
+- Az első változat: vadnyugati város és lobbyk
+- 10 vadnyugati fegyver, mindegyikhez többféle kinézet
+- Választható városlakók: bandita, farmer, orvos és mások
