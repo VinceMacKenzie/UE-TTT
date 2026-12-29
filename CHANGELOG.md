@@ -2,6 +2,23 @@
 
 Mi változott a TTT egyes változataiban. A kiadott változatok a [Releases](https://github.com/VinceMacKenzie/UE-TTT/releases) oldalon tölthetők le.
 
+## [0.5.1](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.5.1) – 2026-12-29
+
+### Vásárlás a /skin menüben
+- A fiókodban lévő pénzből megveheted a 32 különleges karaktert, a ruhákat, hajakat, hajszíneket, szakállakat és kalapokat
+- 10 ölés effekt, mindegyiket videón nézheted meg vásárlás előtt
+- 15 győzelmi animáció, a kör végén játszódik le, ha nyertél
+- Az effektet és a győzelmi animációt vásárlás után a Szóközzel veszed fel
+
+### Mozdulatok
+- 20 mozdulat egy keréken: tartsd nyomva az egérgörgőt, válassz, és engedd el
+- A kerék helyeit az F billentyűvel szerkesztheted
+- 47 új mozdulat, amikor egy helyben állsz, külön minden fegyverhez
+
+### Hangok
+- 20 új hang az effektekhez, a győzelmi animációkhoz és a mozdulatokhoz
+- A különleges karaktereknek saját hangja van, és a ruhájuk is másképp szól
+
 ## [0.5](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.5) – 2026-12-28
 
 ### Hangok
