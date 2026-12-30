@@ -2,6 +2,24 @@
 
 Mi változott a TTT egyes változataiban. A kiadott változatok a [Releases](https://github.com/VinceMacKenzie/UE-TTT/releases) oldalon tölthetők le.
 
+## [0.6](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.6) – 2026-12-30
+
+### Küldetések
+- 14 kis küldetés a városban: csirkefogás, bálaszállítás, itatás, körözési plakát, harangozás, elszabadult ló, postazsák, lámpagyújtás, tűzoltás, patkolás, tojásgyűjtés, aranymosás, kóbor kutya és whiskeykör
+- Nem kötelezőek, a teljesítésükért pénzt kapsz a lobbiban és a fiókodba is
+- A feladataid listája a bal oldalon van, a jelölők mutatják az irányt és a távolságot
+- A Banditák szabotázst kapnak küldetésnek, a listájukat csak ők látják
+
+### Város
+- A szénabálák meggyújthatók, a tüzet el lehet oltani
+- Bálát lóháton is vihetsz
+- A lovak megijednek a lövésektől
+- A tyúkok lelőhetők
+
+### Hangok
+- Új hangok a küldetésekhez
+- Új patahang a földúton
+
 ## [0.5.1](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.5.1) – 2026-12-29
 
 ### Vásárlás a /skin menüben
