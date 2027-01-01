@@ -2,6 +2,16 @@
 
 Mi változott a TTT egyes változataiban. A kiadott változatok a [Releases](https://github.com/VinceMacKenzie/UE-TTT/releases) oldalon tölthetők le.
 
+## [0.7.1](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.7.1) – 2027-01-01
+
+### Lobbyk
+- Ha a hostot kiszavazzák, a küldetések száma nem változik
+- Ha a régi host játéka a váltáskor leáll, a játékosok maguktól visszakapcsolódnak
+- A kiszavazás ablaka új feliratot kapott
+
+### Adminoknak
+- /fly közben a nézés iránya nem változtat a magasságon, csak a fel és le gombok
+
 ## [0.7](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.7) – 2027-01-01
 
 ### Város
