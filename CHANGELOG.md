@@ -2,6 +2,30 @@
 
 Mi változott a TTT egyes változataiban. A kiadott változatok a [Releases](https://github.com/VinceMacKenzie/UE-TTT/releases) oldalon tölthetők le.
 
+## [0.7](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.7) – 2027-01-01
+
+### Város
+- A kutyák és a macskák simogathatók, de 15% eséllyel harapnak vagy karmolnak. Van, amelyik inkább elmegy előled
+
+### Küldetések
+- Rövid és hosszú küldetések, a számukat a host állítja be
+- A Banditáknak is vannak rövid és hosszú szabotázsaik
+- Az Official szobákban 2 rövid és 1 hosszú küldetés jár
+
+### Lobbyk
+- /votekick: szavazás egy játékos kirúgására. Ha a célponton kívül mindenki igennel szavaz, 5 percig nem jöhet vissza
+- A host is kiszavazható, a lobbyt ilyenkor a szavazás indítója kapja meg a kör végén
+- A kirúgás és a kitiltás azt is kiteszi, akinek a játéka nem lép ki magától
+
+### Adminoknak
+- Három sorozatlövő fegyver: Thompson, MP 18 és Lewis, a /fegyver paranccsal
+- /fly: repülés a 2-es admin szinttől
+
+### Javítások
+- A lövések hangja a távolsággal halkul, kb. 200 méternél elnémul
+- Pontosabb célzás a lasszóval és a dobható tárgyakkal
+- A füstbomba nem gurul el messzire
+
 ## [0.6](https://github.com/VinceMacKenzie/UE-TTT/releases/tag/v0.6) – 2026-12-30
 
 ### Küldetések
